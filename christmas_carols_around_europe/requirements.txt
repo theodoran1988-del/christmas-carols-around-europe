@@ -1,4 +1,0 @@
-streamlit>=1.32
-streamlit-folium>=0.18
-folium>=0.16
-requests>=2.31
